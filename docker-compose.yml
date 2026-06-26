@@ -1,0 +1,39 @@
+services:
+  strapi:
+    build:
+      context: ./kazakhstan-news-cms
+    container_name: kazakhstan-news-strapi
+    restart: unless-stopped
+    env_file:
+      - ./kazakhstan-news-cms/.env
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 1337
+      DATABASE_CLIENT: sqlite
+      DATABASE_FILENAME: /data/data.db
+    volumes:
+      - ./kazakhstan-news-cms/.tmp:/data
+      - ./kazakhstan-news-cms/public/uploads:/app/public/uploads
+    ports:
+      - "1337:1337"
+
+  frontend:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_STRAPI_URL: ${NEXT_PUBLIC_STRAPI_URL:-http://localhost:1337}
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        STRAPI_INTERNAL_URL: http://strapi:1337
+    container_name: kazakhstan-news-frontend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      NEXT_PUBLIC_STRAPI_URL: ${NEXT_PUBLIC_STRAPI_URL:-http://localhost:1337}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      STRAPI_INTERNAL_URL: http://strapi:1337
+    depends_on:
+      - strapi
+    ports:
+      - "3000:3000"

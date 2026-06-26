@@ -1,0 +1,36 @@
+{
+  "name": "kazakhstan-news-cms",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Full Strapi CMS for Kazakhstan ЖКХ news portal",
+  "scripts": {
+    "build": "strapi build && node scripts/copy-strapi-assets.js",
+    "develop": "npm run build && strapi start",
+    "dev": "npm run develop",
+    "start": "strapi start",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.47.0",
+    "@strapi/plugin-users-permissions": "5.47.0",
+    "@strapi/strapi": "5.47.0",
+    "better-sqlite3": "12.8.0",
+    "cheerio": "1.2.0",
+    "esbuild": "0.27.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.4",
+    "styled-components": "6.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "5.7.3"
+  },
+  "engines": {
+    "node": ">=20 <=24.x.x",
+    "npm": ">=9.0.0"
+  },
+  "strapi": {
+    "uuid": "kazakhstan-news-cms"
+  }
+}

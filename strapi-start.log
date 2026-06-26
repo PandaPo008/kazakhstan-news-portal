@@ -1,0 +1,532 @@
+
+> kazakhstan-news-cms@0.1.0 start
+> strapi start
+
+(node:32724) [DEP0187] DeprecationWarning: Passing invalid argument types to fs.existsSync is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-06-25 22:24:31.162] [33mwarn[39m: [email]: The "sendmail" email provider is still supported, but for most production setups that use a dedicated SMTP relay, consider switching to @strapi/provider-email-nodemailer (set `provider` to `"nodemailer"` in your email plugin config). This message is only shown in non-production environments.
+[2026-06-25 22:24:31.296] [32minfo[39m: Автопарсинг ЖКХ News: cron=on, parser=on, rule=0 */5 * * * *, limit=3
+
+ Project information
+
+[90m┌────────────────────[39m[90m┬──────────────────────────────────────────────────┐[39m
+[90m│[39m Time               [90m│[39m Thu Jun 25 2026 22:24:31 GMT+0500 (Казахстан)    [90m│[39m
+[90m│[39m Launched in        [90m│[39m 1781 ms                                          [90m│[39m
+[90m│[39m Environment        [90m│[39m development                                      [90m│[39m
+[90m│[39m Process PID        [90m│[39m 32724                                            [90m│[39m
+[90m│[39m Version            [90m│[39m 5.47.0 (node v24.12.0)                           [90m│[39m
+[90m│[39m Edition            [90m│[39m Community                                        [90m│[39m
+[90m│[39m Database           [90m│[39m sqlite                                           [90m│[39m
+[90m│[39m Database name      [90m│[39m .tmp\data.db                                     [90m│[39m
+[90m└────────────────────[39m[90m┴──────────────────────────────────────────────────┘[39m
+
+ Actions available
+
+Welcome back!
+To manage your project 🚀, go to the administration panel at:
+http://localhost:1337/admin
+
+To access the server ⚡️, go to:
+http://localhost:1337
+
+[2026-06-25 22:24:31.309] [32minfo[39m: Strapi started successfully
+[2026-06-25 22:24:50.766] [32mhttp[39m: GET /api/sources?pagination[pageSize]=100 (15 ms) 200
+[2026-06-25 22:24:50.790] [32mhttp[39m: GET /api/articles?pagination[pageSize]=3&sort=publishedAt:desc&populate=* (15 ms) 200
+[2026-06-25 22:24:50.815] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek (16 ms) 200
+[2026-06-25 22:24:50.830] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:24:50.841] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=3&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek (9 ms) 200
+[2026-06-25 22:24:53.042] [32mhttp[39m: GET /admin (2 ms) 200
+[2026-06-25 22:25:00.009] [32minfo[39m: Автопарсинг запущен: limitPerSource=3
+[2026-06-25 22:25:08.225] [32mhttp[39m: GET /api/articles?pagination[pageSize]=1&sort=publishedAt:desc&populate=* (7 ms) 200
+[2026-06-25 22:25:08.581] [32mhttp[39m: GET /api/articles?pagination[pageSize]=3&filters[$or][0][sourceName][$containsi]=ikomek&filters[$or][1][sourceUrl][$containsi]=ikomek&filters[$or][2][originalUrl][$containsi]=ikomek (8 ms) 200
+[2026-06-25 22:25:08.595] [32mhttp[39m: GET /api/articles?pagination[pageSize]=3&filters[sourceName][$containsi]=ikomek (5 ms) 200
+[2026-06-25 22:25:08.601] [32mhttp[39m: GET /api/articles?pagination[pageSize]=3&filters[source][$containsi]=ikomek (4 ms) 200
+[2026-06-25 22:25:08.605] [32mhttp[39m: GET /api/articles?pagination[pageSize]=3&filters[category][slug][$containsi]=zhkh (2 ms) 400
+[2026-06-25 22:25:14.240] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.240] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async generateWithGemini (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:741:11)
+    at async processTelegramSource (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:845:28)
+[2026-06-25 22:25:14.349] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.349] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async resolveCoverImageForArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:139:31)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1135:26)
+[2026-06-25 22:25:14.439] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.439] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.532] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.532] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.622] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.622] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.715] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.715] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.808] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.809] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.907] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.908] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:14.999] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:14.999] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:15.091] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:15.091] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:15.110] [32minfo[39m: AI Draft автоматически опубликован: Публикация iKOMEK109 37624
+[2026-06-25 22:25:23.668] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (13 ms) 200
+[2026-06-25 22:25:23.678] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (8 ms) 200
+[2026-06-25 22:25:23.773] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:25:23.783] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (9 ms) 200
+[2026-06-25 22:25:35.368] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.368] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async generateWithGemini (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:741:11)
+    at async processTelegramSource (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:845:28)
+[2026-06-25 22:25:35.473] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.473] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async resolveCoverImageForArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:139:31)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1135:26)
+[2026-06-25 22:25:35.568] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.568] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:35.777] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.777] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:35.872] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.872] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:35.969] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:35.969] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:36.060] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:36.060] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:36.160] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:36.160] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:36.255] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:36.255] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:36.345] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:36.345] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:36.363] [32minfo[39m: AI Draft автоматически опубликован: Публикация iKOMEK109 37632
+[2026-06-25 22:25:39.005] [33mwarn[39m: Gemini attempt 1 failed: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[2026-06-25 22:25:39.678] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (14 ms) 200
+[2026-06-25 22:25:39.691] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:25:54.957] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:54.957] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async generateWithGemini (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:741:11)
+    at async processTelegramSource (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:845:28)
+[2026-06-25 22:25:55.064] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:55.064] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async resolveCoverImageForArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:139:31)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1135:26)
+[2026-06-25 22:25:55.158] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:55.158] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:55.255] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:55.255] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:55.349] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:55.349] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:55.444] [33mwarn[39m: Ошибка загрузки изображения в Strapi
+[2026-06-25 22:25:55.444] [33mwarn[39m: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+    at new ReadStream (node:internal/fs/streams:186:5)
+    at Object.createReadStream (node:fs:3179:10)
+    at currentFile.getStream (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:135:40)
+    at Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\provider.js:15:36)
+    at uploadFileAndPersist (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:242:48)
+    at async Promise.all (index 0)
+    at async Object.upload (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\node_modules\@strapi\upload\dist\server\services\upload.js:172:33)
+    at async uploadRemoteImageToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:498:31)
+    at async uploadRemoteImagesToStrapi (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:521:30)
+    at async publishDraftAsArticle (C:\Users\Beknazar\Desktop\eknot\kazakhstan-news-portal\kazakhstan-news-cms\dist\src\api\ai-draft\controllers\ai-draft.js:1141:29)
+[2026-06-25 22:25:55.460] [32minfo[39m: AI Draft автоматически опубликован: Публикация iKOMEK109 37640
+[2026-06-25 22:25:55.461] [32mhttp[39m: POST /api/parse-active-sources-and-generate-drafts (55450 ms) 200
+[2026-06-25 22:25:55.465] [32minfo[39m: Автопарсинг завершён: источников 1, создано 3, дубликаты 0, отклонено 0
+[2026-06-25 22:25:59.789] [32mhttp[39m: GET /api/sources?pagination[pageSize]=100 (3 ms) 200
+[2026-06-25 22:25:59.806] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (13 ms) 200
+[2026-06-25 22:25:59.817] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (9 ms) 200
+[2026-06-25 22:25:59.908] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=5&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (9 ms) 200
+[2026-06-25 22:26:00.453] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:26:02.578] [32mhttp[39m: GET /admin (2 ms) 200
+[2026-06-25 22:26:03.986] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=200&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (10 ms) 200
+[2026-06-25 22:30:00.016] [32minfo[39m: Автопарсинг запущен: limitPerSource=3
+[2026-06-25 22:30:00.607] [32mhttp[39m: POST /api/parse-active-sources-and-generate-drafts (589 ms) 200
+[2026-06-25 22:30:00.610] [32minfo[39m: Автопарсинг завершён: источников 1, создано 0, дубликаты 3, отклонено 0
+[2026-06-25 22:35:00.011] [32minfo[39m: Автопарсинг запущен: limitPerSource=3
+[2026-06-25 22:35:00.522] [32mhttp[39m: POST /api/parse-active-sources-and-generate-drafts (510 ms) 200
+[2026-06-25 22:35:00.523] [32minfo[39m: Автопарсинг завершён: источников 1, создано 0, дубликаты 3, отклонено 0
+[2026-06-25 22:35:57.641] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (13 ms) 200
+[2026-06-25 22:35:57.654] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:36:04.719] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (2 ms) 400
+[2026-06-25 22:36:05.150] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (2 ms) 400
+[2026-06-25 22:36:05.513] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:36:05.871] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (13 ms) 200
+[2026-06-25 22:36:05.880] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (8 ms) 200
+[2026-06-25 22:36:06.635] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (9 ms) 200
+[2026-06-25 22:36:07.848] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=infrastructure (2 ms) 400
+[2026-06-25 22:36:08.649] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (2 ms) 400
+[2026-06-25 22:36:09.633] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (2 ms) 400
+[2026-06-25 22:36:10.388] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=infrastructure (1 ms) 400
+[2026-06-25 22:36:12.139] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:36:12.151] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:36:16.912] [32mhttp[39m: GET /admin (1 ms) 200
+[2026-06-25 22:36:16.926] [32mhttp[39m: GET /admin/strapi-Bct2DHHv.js (2 ms) 200
+[2026-06-25 22:36:17.400] [32mhttp[39m: GET /admin/project-type (1 ms) 200
+[2026-06-25 22:36:17.437] [32mhttp[39m: GET /favicon.ico (1 ms) 200
+[2026-06-25 22:36:17.442] [32mhttp[39m: GET /admin/en-GB-L84pc9Es.js (2 ms) 200
+[2026-06-25 22:36:17.442] [32mhttp[39m: GET /admin/ru.json-C1eweu3H.js (1 ms) 200
+[2026-06-25 22:36:17.451] [32mhttp[39m: GET /admin/en.json-DHM32a_G.js (2 ms) 200
+[2026-06-25 22:36:17.451] [32mhttp[39m: GET /admin/ru.json-DppMEg_H.js (1 ms) 200
+[2026-06-25 22:36:17.455] [32mhttp[39m: GET /admin/en.json-D9sQWo1q.js (2 ms) 200
+[2026-06-25 22:36:17.456] [32mhttp[39m: GET /admin/ru.json-C9Wj6lwb.js (2 ms) 200
+[2026-06-25 22:36:17.459] [32mhttp[39m: GET /admin/en.json-HhrraMjB.js (2 ms) 200
+[2026-06-25 22:36:17.459] [32mhttp[39m: GET /admin/ru.json-BTOeVw-U.js (1 ms) 200
+[2026-06-25 22:36:17.461] [32mhttp[39m: GET /admin/en.json-Cy-wIFSM.js (1 ms) 200
+[2026-06-25 22:36:17.462] [32mhttp[39m: GET /admin/ru.json-DvROebFE.js (1 ms) 200
+[2026-06-25 22:36:17.463] [32mhttp[39m: GET /admin/en.json-BfUxjZI3.js (1 ms) 200
+[2026-06-25 22:36:17.464] [32mhttp[39m: GET /admin/en.json-ClQ4xpLD.js (1 ms) 200
+[2026-06-25 22:36:17.465] [32mhttp[39m: GET /admin/ru.json-DXk6OqW3.js (0 ms) 200
+[2026-06-25 22:36:17.466] [32mhttp[39m: GET /admin/en.json-2aUkCQl8.js (0 ms) 200
+[2026-06-25 22:36:17.468] [32mhttp[39m: GET /admin/ru.json-GjRBn8bc.js (1 ms) 200
+[2026-06-25 22:36:17.469] [32mhttp[39m: GET /admin/en.json-CSSE1i3d.js (1 ms) 200
+[2026-06-25 22:36:17.471] [32mhttp[39m: GET /admin/ru.json-BEJjU3Va.js (1 ms) 200
+[2026-06-25 22:36:17.472] [32mhttp[39m: GET /admin/en.json-DHPNOFD5.js (1 ms) 200
+[2026-06-25 22:36:17.473] [32mhttp[39m: GET /admin/ru.json-DP1LyEyv.js (0 ms) 200
+[2026-06-25 22:36:17.492] [32mhttp[39m: GET /admin/AuthenticatedLayout-BzzeXvro.js (1 ms) 200
+[2026-06-25 22:36:17.492] [32mhttp[39m: GET /admin/users-DLc-PG84.js (0 ms) 200
+[2026-06-25 22:36:17.495] [32mhttp[39m: GET /admin/index-ButZheD3.js (1 ms) 200
+[2026-06-25 22:36:17.496] [32mhttp[39m: GET /admin/index-BRVyLNfZ.js (1 ms) 200
+[2026-06-25 22:36:17.498] [32mhttp[39m: GET /admin/PrivateRoute-C_QGOd0y.js (1 ms) 200
+[2026-06-25 22:36:17.498] [32mhttp[39m: GET /admin/index-Cvi7BB1q.js (0 ms) 200
+[2026-06-25 22:36:17.500] [32mhttp[39m: GET /admin/HomePage-BoIp0RyX.js (1 ms) 200
+[2026-06-25 22:36:17.500] [32mhttp[39m: GET /admin/useDragLayer-YcO5XGm2.js (0 ms) 200
+[2026-06-25 22:36:17.503] [32mhttp[39m: GET /admin/WidgetHelpers-DbdS9ayT.js (0 ms) 200
+[2026-06-25 22:36:17.527] [32mhttp[39m: GET /admin/init (2 ms) 200
+[2026-06-25 22:36:30.426] [32mhttp[39m: GET /admin (1 ms) 200
+[2026-06-25 22:36:30.459] [32mhttp[39m: GET /admin/strapi-Bct2DHHv.js (2 ms) 200
+[2026-06-25 22:36:30.901] [32mhttp[39m: GET /admin/project-type (1 ms) 200
+[2026-06-25 22:36:30.961] [32mhttp[39m: GET /admin/AuthenticatedLayout-BzzeXvro.js (3 ms) 200
+[2026-06-25 22:36:30.961] [32mhttp[39m: GET /admin/index-ButZheD3.js (2 ms) 200
+[2026-06-25 22:36:30.961] [32mhttp[39m: GET /admin/PrivateRoute-C_QGOd0y.js (1 ms) 200
+[2026-06-25 22:36:30.966] [32mhttp[39m: GET /admin/index-Cvi7BB1q.js (3 ms) 200
+[2026-06-25 22:36:30.966] [32mhttp[39m: GET /admin/HomePage-BoIp0RyX.js (1 ms) 200
+[2026-06-25 22:36:30.966] [32mhttp[39m: GET /admin/useDragLayer-YcO5XGm2.js (0 ms) 200
+[2026-06-25 22:36:30.970] [32mhttp[39m: GET /admin/WidgetHelpers-DbdS9ayT.js (1 ms) 200
+[2026-06-25 22:36:30.999] [32mhttp[39m: GET /admin/init (2 ms) 200
+[2026-06-25 22:36:32.024] [32mhttp[39m: POST /admin/login (79 ms) 200
+[2026-06-25 22:36:32.048] [32mhttp[39m: GET /admin/users/me (14 ms) 200
+[2026-06-25 22:36:32.060] [32mhttp[39m: GET /admin/users/me/permissions (11 ms) 200
+[2026-06-25 22:36:32.077] [32mhttp[39m: GET /admin/telemetry-properties (16 ms) 200
+[2026-06-25 22:36:32.077] [32mhttp[39m: GET /admin/information (9 ms) 200
+[2026-06-25 22:36:32.139] [32mhttp[39m: GET /admin/guided-tour-meta (11 ms) 200
+[2026-06-25 22:36:32.150] [32mhttp[39m: GET /admin/homepage/layout (9 ms) 200
+[2026-06-25 22:36:32.161] [32mhttp[39m: GET /admin/homepage/key-statistics (11 ms) 200
+[2026-06-25 22:36:32.175] [32mhttp[39m: GET /content-manager/homepage/count-documents (14 ms) 200
+[2026-06-25 22:36:32.178] [32mhttp[39m: GET /admin/license-limit-information (38 ms) 200
+[2026-06-25 22:36:32.178] [32mhttp[39m: GET /admin/Widgets-B9cJwBOu.js (1 ms) 200
+[2026-06-25 22:36:32.178] [32mhttp[39m: GET /admin/Widgets-CEehWLEX.js (2 ms) 200
+[2026-06-25 22:36:32.328] [32mhttp[39m: GET /content-manager/homepage/recent-documents?action=update (27 ms) 200
+[2026-06-25 22:36:32.346] [32mhttp[39m: GET /content-manager/homepage/recent-documents?action=publish (17 ms) 200
+[2026-06-25 22:36:33.797] [32mhttp[39m: GET /admin/layout-DOznWCG5.js (1 ms) 200
+[2026-06-25 22:36:33.798] [32mhttp[39m: GET /admin/CardDragPreview-BrL3RHwy.js (2 ms) 200
+[2026-06-25 22:36:33.798] [32mhttp[39m: GET /admin/hooks-mRhfg8OF.js (1 ms) 200
+[2026-06-25 22:36:33.833] [32mhttp[39m: GET /content-manager/init (8 ms) 200
+[2026-06-25 22:36:33.850] [32mhttp[39m: GET /content-manager/content-types-settings (16 ms) 200
+[2026-06-25 22:36:33.899] [32mhttp[39m: GET /admin/ListViewPage-CAPT0NcP.js (1 ms) 200
+[2026-06-25 22:36:33.900] [32mhttp[39m: GET /admin/SearchInput-DTDdl_1o.js (1 ms) 200
+[2026-06-25 22:36:33.922] [32mhttp[39m: GET /content-manager/init (7 ms) 200
+[2026-06-25 22:36:33.954] [32mhttp[39m: GET /content-manager/content-types/api::ai-draft.ai-draft/configuration (9 ms) 200
+[2026-06-25 22:36:33.987] [32mhttp[39m: GET /content-manager/collection-types/api::ai-draft.ai-draft?page=1&pageSize=10&sort=originalTitle%3AASC (24 ms) 200
+[2026-06-25 22:36:34.105] [32mhttp[39m: GET /admin/ai-feature-config (8 ms) 404
+[2026-06-25 22:36:34.113] [32mhttp[39m: GET /i18n/locales (8 ms) 200
+[2026-06-25 22:37:07.240] [32mhttp[39m: GET /content-manager/collection-types/api::ai-draft.ai-draft/l7i0a2te4ygtiglhp06943ah (11 ms) 200
+[2026-06-25 22:37:07.365] [32mhttp[39m: GET /admin/ai-feature-config (7 ms) 404
+[2026-06-25 22:37:07.374] [32mhttp[39m: GET /i18n/ai-localization-jobs/collection-types/api::ai-draft.ai-draft/l7i0a2te4ygtiglhp06943ah (7 ms) 404
+[2026-06-25 22:37:07.383] [32mhttp[39m: GET /i18n/settings (7 ms) 200
+[2026-06-25 22:37:07.391] [32mhttp[39m: GET /content-manager/preview/url/api::ai-draft.ai-draft?documentId=l7i0a2te4ygtiglhp06943ah&locale=&status=published (7 ms) 404
+[2026-06-25 22:37:07.493] [32mhttp[39m: GET /admin/ai-feature-config (7 ms) 404
+[2026-06-25 22:37:07.502] [32mhttp[39m: GET /content-manager/collection-types/api::ai-draft.ai-draft/l7i0a2te4ygtiglhp06943ah/actions/countDraftRelations (7 ms) 200
+[2026-06-25 22:37:09.123] [32mhttp[39m: GET /admin/ai-feature-config (8 ms) 404
+[2026-06-25 22:37:34.996] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (17 ms) 200
+[2026-06-25 22:37:38.075] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (2 ms) 400
+[2026-06-25 22:37:38.745] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (2 ms) 400
+[2026-06-25 22:37:39.268] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=housing (2 ms) 400
+[2026-06-25 22:37:39.706] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=infrastructure (2 ms) 400
+[2026-06-25 22:37:40.856] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=housing (2 ms) 400
+[2026-06-25 22:37:41.835] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:37:41.845] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (8 ms) 200
+[2026-06-25 22:37:42.736] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:37:43.776] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=housing (2 ms) 400
+[2026-06-25 22:37:45.856] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (2 ms) 400
+[2026-06-25 22:37:46.971] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (12 ms) 200
+[2026-06-25 22:37:50.419] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (2 ms) 400
+[2026-06-25 22:37:51.907] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (3 ms) 400
+[2026-06-25 22:37:52.456] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=infrastructure (2 ms) 400
+[2026-06-25 22:37:52.911] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (2 ms) 400
+[2026-06-25 22:37:53.311] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=housing (2 ms) 400
+[2026-06-25 22:38:11.472] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=infrastructure (3 ms) 400
+[2026-06-25 22:38:11.879] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=housing (1 ms) 400
+[2026-06-25 22:38:12.278] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=landscaping (2 ms) 400
+[2026-06-25 22:38:12.897] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek&filters%5Bcategory%5D%5Bslug%5D%5B%24containsi%5D=utilities (3 ms) 400
+[2026-06-25 22:38:13.278] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:38:13.290] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (10 ms) 200
+[2026-06-25 22:38:13.686] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:38:19.024] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (11 ms) 200
+[2026-06-25 22:38:19.034] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (8 ms) 200

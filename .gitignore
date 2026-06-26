@@ -1,0 +1,25 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env*.local
+eknot-cms/.env
+kazakhstan-news-cms/.env
+
+# Common ignores
+node_modules
+eknot-cms/node_modules
+kazakhstan-news-cms/node_modules
+.next/
+eknot-cms/dist/
+eknot-cms/.cache/
+eknot-cms/build/
+kazakhstan-news-cms/dist/
+kazakhstan-news-cms/.cache/
+kazakhstan-news-cms/build/
+.DS_Store

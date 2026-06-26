@@ -1,0 +1,71 @@
+Already up to date
+Done in 426ms using pnpm v11.9.0
+$ npm --prefix kazakhstan-news-cms run develop
+npm warn Unknown env config "manage-package-manager-versions". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> kazakhstan-news-cms@0.1.0 develop
+> npm run build && strapi start
+
+npm warn Unknown env config "manage-package-manager-versions". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> kazakhstan-news-cms@0.1.0 build
+> strapi build && node scripts/copy-strapi-assets.js
+
+- Compiling TS
+√ Compiling TS (2838ms)
+- Building build context
+
+[INFO] Including the following ENV variables as part of the JS bundle:
+    - ADMIN_PATH
+    - STRAPI_ADMIN_BACKEND_URL
+    - STRAPI_TELEMETRY_DISABLED
+    - STRAPI_AI_URL
+    - STRAPI_ANALYTICS_URL
+(node:15812) [DEP0187] DeprecationWarning: Passing invalid argument types to fs.existsSync is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+√ Building build context (227ms)
+- Building admin panel
+
+√ Building admin panel (24158ms)
+(node:14264) [DEP0187] DeprecationWarning: Passing invalid argument types to fs.existsSync is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-06-26 03:24:09.479] [33mwarn[39m: [email]: The "sendmail" email provider is still supported, but for most production setups that use a dedicated SMTP relay, consider switching to @strapi/provider-email-nodemailer (set `provider` to `"nodemailer"` in your email plugin config). This message is only shown in non-production environments.
+[2026-06-26 03:24:09.768] [32minfo[39m: Автопарсинг ЖКХ News: cron=on, parser=on, rule=0 */5 * * * *, limit=3
+
+ Project information
+
+[90m┌────────────────────[39m[90m┬──────────────────────────────────────────────────┐[39m
+[90m│[39m Time               [90m│[39m Fri Jun 26 2026 03:24:09 GMT+0500 (Казахстан)    [90m│[39m
+[90m│[39m Launched in        [90m│[39m 2551 ms                                          [90m│[39m
+[90m│[39m Environment        [90m│[39m development                                      [90m│[39m
+[90m│[39m Process PID        [90m│[39m 14264                                            [90m│[39m
+[90m│[39m Version            [90m│[39m 5.47.0 (node v24.16.0)                           [90m│[39m
+[90m│[39m Edition            [90m│[39m Community                                        [90m│[39m
+[90m│[39m Database           [90m│[39m sqlite                                           [90m│[39m
+[90m│[39m Database name      [90m│[39m .tmp\data.db                                     [90m│[39m
+[90m└────────────────────[39m[90m┴──────────────────────────────────────────────────┘[39m
+
+ Actions available
+
+Welcome back!
+To manage your project 🚀, go to the administration panel at:
+http://localhost:1337/admin
+
+To access the server ⚡️, go to:
+http://localhost:1337
+
+[2026-06-26 03:24:09.833] [32minfo[39m: Strapi started successfully
+[2026-06-26 03:24:44.790] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=50&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (33 ms) 200
+[2026-06-26 03:24:44.808] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=9&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (13 ms) 200
+[2026-06-26 03:24:44.821] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=200&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (10 ms) 200
+[2026-06-26 03:24:45.053] [32mhttp[39m: GET /api/articles?pagination%5Bpage%5D=1&pagination%5BpageSize%5D=200&sort=publishedAt%3Adesc&populate=*&filters%5B%24or%5D%5B0%5D%5BsourceName%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B1%5D%5BsourceUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B2%5D%5BoriginalUrl%5D%5B%24containsi%5D=ikomek&filters%5B%24or%5D%5B3%5D%5Bsource%5D%5B%24containsi%5D=ikomek (8 ms) 200
+[2026-06-26 03:24:46.185] [32mhttp[39m: GET /api/articles?pagination%5BpageSize%5D=3&populate=* (8 ms) 200
+[2026-06-26 03:25:00.013] [32minfo[39m: Автопарсинг запущен: limitPerSource=3
+[2026-06-26 03:25:00.058] [32mhttp[39m: POST /api/parse-active-sources-and-generate-drafts (39 ms) 200
+[2026-06-26 03:25:00.061] [32minfo[39m: Автопарсинг завершён: источников 0, создано 0, дубликаты 0, отклонено 0
+[2026-06-26 03:25:14.875] [32mhttp[39m: GET /api/sources?pagination%5BpageSize%5D=100 (6 ms) 200
+[2026-06-26 03:25:14.890] [32mhttp[39m: GET /api/categories?pagination%5BpageSize%5D=100 (6 ms) 200
+[2026-06-26 03:30:00.004] [32minfo[39m: Автопарсинг запущен: limitPerSource=3
+[2026-06-26 03:30:00.011] [32mhttp[39m: POST /api/parse-active-sources-and-generate-drafts (4 ms) 200
+[2026-06-26 03:30:00.014] [32minfo[39m: Автопарсинг завершён: источников 0, создано 0, дубликаты 0, отклонено 0
+[ELIFECYCLE] Command failed with exit code 4294967295.

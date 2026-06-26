@@ -1,0 +1,203 @@
+Already up to date
+Done in 300ms using pnpm v11.9.0
+$ next dev
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://26.206.171.84:3000
+- Environments: .env.local
+✓ Ready in 455ms
+Creating turbopack project {
+  dir: 'C:\\Users\\Beknazar\\Desktop\\eknot\\kazakhstan-news-portal',
+  testMode: true
+}
+
+ GET / 200 in 719ms (next.js: 480ms, application-code: 239ms)
+[browser] In HTML, <a> cannot be a descendant of <a>.
+This will cause a hydration error.
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <HomePage>
+              <div className="mx-auto ma...">
+                <FeaturedHero>
+                <div className="mt-14">
+                  <SectionHeading>
+                  <NewsGrid initialItems={[...]} initialPage={1} totalPages={2} pageSize={9}>
+                    <div>
+                      <div className="grid gap-6...">
+                        <ArticleCard article={{id:30,slug:"ot...", ...}}>
+                          <article className="group flex...">
+                            <LinkComponent href="/news/otkl..." className="relative b...">
+>                             <a
+>                               className="relative block aspect-[16/10] overflow-hidden bg-slate-100"
+>                               ref={function}
+>                               onClick={function onClick}
+>                               onMouseEnter={function onMouseEnter}
+>                               onTouchStart={function onTouchStart}
+>                               href="/news/otklyuchenie-elektroenergii-26-iyunya-v-ryade-rayonov-goroda-1782408336345"
+>                             >
+                                <img>
+                                <img>
+                                <CategoryBadge article={{id:30,slug:"ot...", ...}} className="absolute l...">
+                                  <LinkComponent href="/category/..." className="inline-fle...">
+>                                   <a
+>                                     className="inline-flex w-fit items-center rounded-full bg-primary px-3 py-1 text..."
+>                                     ref={function}
+>                                     onClick={function onClick}
+>                                     onMouseEnter={function onMouseEnter}
+>                                     onTouchStart={function onTouchStart}
+>                                     href="/category/zhkh"
+>                                   >
+                            ...
+                        ...
+                      ...
+          ...
+        ...
+ 
+[browser] <a> cannot contain a nested <a>.
+See this log for the ancestor stack trace. 
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at a (<anonymous>)
+    at CategoryBadge (components/article-card.tsx:18:5)
+    at ArticleCard (components/article-card.tsx:47:9)
+    at <unknown> (components/news-grid.tsx:56:11)
+    at Array.map (<anonymous>)
+    at NewsGrid (components/news-grid.tsx:55:16)
+    at HomePage (app\page.tsx:20:9)
+  16 |   const { locale } = useLocale()
+  17 |   return (
+> 18 |     <Link
+     |     ^
+  19 |       href={`/category/${article.category}`}
+  20 |       className={`inline-flex w-fit items-center rounded-full bg-primary px-3 py-1 text-xs...
+  21 |     >
+ GET / 200 in 148ms (next.js: 4ms, application-code: 144ms)
+ GET /api/news?page=1&pageSize=5&category=zhkh 200 in 115ms (next.js: 54ms, application-code: 61ms)
+ GET /category/zhkh 200 in 506ms (next.js: 434ms, generate-params: 407ms, application-code: 72ms)
+ GET / 200 in 98ms (next.js: 8ms, application-code: 90ms)
+[browser] In HTML, <a> cannot be a descendant of <a>.
+This will cause a hydration error.
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <HomePage>
+              <div className="mx-auto ma...">
+                <FeaturedHero>
+                <div className="mt-14">
+                  <SectionHeading>
+                  <NewsGrid initialItems={[...]} initialPage={1} totalPages={2} pageSize={9}>
+                    <div>
+                      <div className="grid gap-6...">
+                        <ArticleCard article={{id:32,slug:"vr...", ...}}>
+                          <article className="group flex...">
+                            <LinkComponent href="/news/vrem..." className="relative b...">
+>                             <a
+>                               className="relative block aspect-[16/10] overflow-hidden bg-slate-100"
+>                               ref={function}
+>                               onClick={function onClick}
+>                               onMouseEnter={function onMouseEnter}
+>                               onTouchStart={function onTouchStart}
+>                               href="/news/vremennoe-otklyuchenie-vody-po-ulice-a-102-1782408355445"
+>                             >
+                                <img>
+                                <img>
+                                <CategoryBadge article={{id:32,slug:"vr...", ...}} className="absolute l...">
+                                  <LinkComponent href="/category/..." className="inline-fle...">
+>                                   <a
+>                                     className="inline-flex w-fit items-center rounded-full bg-primary px-3 py-1 text..."
+>                                     ref={function}
+>                                     onClick={function onClick}
+>                                     onMouseEnter={function onMouseEnter}
+>                                     onTouchStart={function onTouchStart}
+>                                     href="/category/zhkh"
+>                                   >
+                            ...
+                        ...
+                      ...
+          ...
+        ...
+ 
+[browser] <a> cannot contain a nested <a>.
+See this log for the ancestor stack trace. 
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at a (<anonymous>)
+    at CategoryBadge (components/article-card.tsx:18:5)
+    at ArticleCard (components/article-card.tsx:47:9)
+    at <unknown> (components/news-grid.tsx:56:11)
+    at Array.map (<anonymous>)
+    at NewsGrid (components/news-grid.tsx:55:16)
+    at HomePage (app\page.tsx:20:9)
+  16 |   const { locale } = useLocale()
+  17 |   return (
+> 18 |     <Link
+     |     ^
+  19 |       href={`/category/${article.category}`}
+  20 |       className={`inline-flex w-fit items-center rounded-full bg-primary px-3 py-1 text-xs...
+  21 |     >
+ GET /category/landscaping 200 in 40ms (next.js: 10ms, generate-params: 5ms, application-code: 31ms)
+ GET /category/utilities 200 in 28ms (next.js: 8ms, generate-params: 4ms, application-code: 21ms)
+ GET /category/zhkh 200 in 32ms (next.js: 3ms, generate-params: 24µs, application-code: 29ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 43ms)
+ GET /category/zhkh 200 in 34ms (next.js: 8ms, generate-params: 4ms, application-code: 26ms)
+ GET /category/infrastructure 200 in 27ms (next.js: 7ms, generate-params: 4ms, application-code: 19ms)
+ GET /category/landscaping 200 in 30ms (next.js: 10ms, generate-params: 6ms, application-code: 21ms)
+ GET /category/utilities 200 in 27ms (next.js: 7ms, generate-params: 4ms, application-code: 20ms)
+ GET /category/infrastructure 200 in 31ms (next.js: 9ms, generate-params: 6ms, application-code: 22ms)
+ GET / 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /category/zhkh 200 in 53ms (next.js: 8ms, generate-params: 4ms, application-code: 45ms)
+ GET /category/utilities 200 in 35ms (next.js: 8ms, generate-params: 5ms, application-code: 27ms)
+ GET /category/landscaping 200 in 28ms (next.js: 7ms, generate-params: 4ms, application-code: 21ms)
+ GET /category/housing 200 in 26ms (next.js: 7ms, generate-params: 4ms, application-code: 19ms)
+ GET /category/infrastructure 200 in 28ms (next.js: 7ms, generate-params: 4ms, application-code: 21ms)
+ GET /category/housing 200 in 31ms (next.js: 9ms, generate-params: 5ms, application-code: 22ms)
+ GET / 200 in 42ms (next.js: 4ms, application-code: 39ms)
+ GET /category/zhkh 200 in 40ms (next.js: 9ms, generate-params: 6ms, application-code: 31ms)
+ GET /category/housing 200 in 32ms (next.js: 9ms, generate-params: 5ms, application-code: 23ms)
+ GET /category/utilities 200 in 28ms (next.js: 8ms, generate-params: 4ms, application-code: 21ms)
+ GET /category/zhkh 200 in 40ms (next.js: 9ms, generate-params: 5ms, application-code: 31ms)
+ GET /category/utilities 200 in 31ms (next.js: 7ms, generate-params: 4ms, application-code: 24ms)
+ GET /category/landscaping 200 in 27ms (next.js: 7ms, generate-params: 4ms, application-code: 20ms)
+ GET /category/infrastructure 200 in 24ms (next.js: 6ms, generate-params: 4ms, application-code: 18ms)
+ GET /category/landscaping 200 in 33ms (next.js: 8ms, generate-params: 5ms, application-code: 24ms)
+ GET /category/housing 200 in 25ms (next.js: 7ms, generate-params: 4ms, application-code: 19ms)
+ GET /category/infrastructure 200 in 35ms (next.js: 9ms, generate-params: 5ms, application-code: 26ms)
+ GET /category/housing 200 in 26ms (next.js: 4ms, generate-params: 23µs, application-code: 22ms)
+ GET /category/landscaping 200 in 32ms (next.js: 9ms, generate-params: 5ms, application-code: 23ms)
+ GET /category/utilities 200 in 29ms (next.js: 8ms, generate-params: 5ms, application-code: 21ms)
+ GET / 200 in 51ms (next.js: 5ms, application-code: 46ms)
+ GET /category/zhkh 200 in 38ms (next.js: 8ms, generate-params: 5ms, application-code: 30ms)
+ GET / 200 in 49ms (next.js: 3ms, application-code: 46ms)
+[?25h
+[ELIFECYCLE] Command failed with exit code 4294967295.
